@@ -1,0 +1,19 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "jj:math",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+
+    "components": {
+      "minecraft:display_name": {
+        "value": "Math"
+      },
+      "minecraft:icon": "math",
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

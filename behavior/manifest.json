@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Math in Minecraft",
+    "name": "Math",
+    "uuid": "6ad13f1d-dfa4-4d81-b4ca-63e9b1130e5a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "metadata": {
+    "authors": ["athumjs"],
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "45ad8c94-6bf4-4654-8356-009fb9d187ae",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "6c395140-22f7-47d1-a273-1be18f4f89ab",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.5.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "11d08d79-5579-49d2-b102-a3c04ce17938",
+      "version": [1, 0, 0]
+    }
+  ]
+}
